@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-secondo',
@@ -6,6 +7,6 @@ import { Component } from '@angular/core';
   templateUrl: './secondo.component.html',
   styleUrl: './secondo.component.css'
 })
-export class SecondoComponent {
+export class secondoComponent {
 
 }
